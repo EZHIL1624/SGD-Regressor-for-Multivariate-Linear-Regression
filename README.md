@@ -22,7 +22,7 @@ To write a program to predict the price of the house and number of occupants in 
 /*
 Program to implement Multi-Output Regression using SGDRegressor
 and compare Linear Regression with SGDRegressor.
-Developed by: RAGA SUSANTH
+Developed by: EZHILARASAN R
 */
 
 import numpy as np
